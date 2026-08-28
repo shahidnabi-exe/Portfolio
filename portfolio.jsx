@@ -82,13 +82,14 @@ const PROJECTS = {
     architecture:
       "A conversational pipeline: incoming messages pass through an NLU layer for intent classification and entity extraction, a finite-state dialogue manager tracks context across turns, and the resolved request hits the appointment system and database before a response is generated.",
     technology:
-      "Next.js and TypeScript for the application layer, Docker for containerized, reproducible environments, and AWS for deployment — chosen to keep the conversational AI layer decoupled from the appointment system it drives.",
+      "Next.js and TypeScript for the application layer, PostgreSQL on Neon for the database, Docker for containerized, reproducible environments, and AWS for deployment — chosen to keep the conversational AI layer decoupled from the appointment system it drives.",
     challenge:
       "Handling code-mixed English/Urdu input reliably in intent classification and entity extraction, and keeping dialogue state consistent across multi-turn conversations (e.g. a user changing their mind mid-booking).",
     result:
       "A working conversational booking experience that replaces multi-step forms with a single natural-language interaction.",
-    stack: ["Next.js", "TypeScript", "Docker", "AWS", "Conversational AI", "NLU"],
+    stack: ["Next.js", "TypeScript", "PostgreSQL (Neon)", "Docker", "AWS", "Conversational AI", "NLU"],
     category: "AI",
+    team: "Team project — built with a teammate.",
     github: "[PLACEHOLDER — ADD REPO URL]",
     live: "[PLACEHOLDER — ADD LIVE URL]",
   },
@@ -126,7 +127,7 @@ const PROCESS = [
 
 const JOURNEY = [
   { period: "[PLACEHOLDER — YEAR]", title: "[PLACEHOLDER — Education]", detail: "[PLACEHOLDER — degree / institution]" },
-  { period: "[PLACEHOLDER — YEAR]", title: "HALO — AI Appointment System", detail: "Designed and built the conversational booking pipeline described above." },
+  { period: "[PLACEHOLDER — YEAR]", title: "HALO — AI Appointment System", detail: "Team project — contributed to the conversational booking pipeline described above." },
   { period: "[PLACEHOLDER — YEAR]", title: "[PLACEHOLDER — Milestone]", detail: "[PLACEHOLDER — add internship, freelance work, or technical milestone]" },
 ];
 
@@ -425,10 +426,10 @@ function About() {
             screen looks like.
           </p>
           <p className="mt-5 text-base leading-relaxed" style={{ color: TOKENS.inkMute }}>
-            AI is a working part of that toolkit, not a headline feature. On HALO, that meant
-            intent classification and dialogue management sitting alongside ordinary CRUD and
-            infrastructure work — the conversational layer only matters if the appointment
-            system underneath it is solid.
+            AI is a working part of that toolkit, not a headline feature. On HALO, a team project,
+            that meant intent classification and dialogue management sitting alongside ordinary
+            CRUD and infrastructure work — the conversational layer only matters if the
+            appointment system underneath it is solid.
           </p>
           <p className="mt-5 text-base leading-relaxed" style={{ color: TOKENS.inkMute }}>
             I care about the same things whether I'm working on a database schema or a genetic
@@ -511,6 +512,11 @@ function HaloCaseStudy() {
           <p className="mt-2 text-base" style={{ color: TOKENS.inkMute }}>
             {PROJECTS.featured.tagline}
           </p>
+          {PROJECTS.featured.team && (
+            <p className="mt-1 font-mono text-[12px]" style={{ color: TOKENS.inkFaint }}>
+              {PROJECTS.featured.team}
+            </p>
+          )}
           <div className="mt-5 flex flex-wrap gap-2">
             {PROJECTS.featured.stack.map((s) => (
               <Tag key={s}>{s}</Tag>
