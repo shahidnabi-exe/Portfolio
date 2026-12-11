@@ -129,12 +129,29 @@ const SKILLS = [
   { label: "Tools", items: ["Git", "GitHub", "Docker", "AWS", "Vercel"] },
 ];
 
-/* Digital Pine and Evotech share the same dates, and both overlap NCAI. Verify before publishing. */
 const EXPERIENCE = [
-  { company: "NCAI", role: "Frontend Developer Intern", period: "Sep 2025 – Oct 2025", detail: "[ADD 1–2 lines on what you actually worked on]" },
-  { company: "Digital Pine", role: "Backend Developer Intern", period: "Jul 2025 – Sep 2025", detail: "[ADD 1–2 lines on what you actually worked on]" },
-  { company: "Evotech", role: "Frontend Developer Intern", period: "Jul 2025 – Sep 2025", detail: "[ADD 1–2 lines on what you actually worked on]" },
-  { company: "CodeAlpha", role: "Frontend Developer Intern", period: "Jul 2024 – Aug 2024", detail: "[ADD 1–2 lines on what you actually worked on]" },
+  {
+    company: "NCAI",
+    role: "Frontend Developer Intern",
+    period: "Sep 2025 – Oct 2025",
+    detail:
+      "Built responsive, reusable React components from design requirements. Focused on usability, accessibility and consistency across screen sizes.",
+  },
+  {
+    company: "Digital Pine",
+    role: "Backend Developer Intern",
+    period: "Jul 2025 – Sep 2025",
+    detail:
+      "Built RESTful APIs with Node.js and Express.js, designed MongoDB schemas, and implemented JWT and cookie-based authentication.",
+  },
+  {
+    company: "Evotech",
+    role: "Frontend Developer Intern (Remote)",
+    period: "Jul 2025 – Sep 2025",
+    detail:
+      "Built component-based, responsive user interfaces in an existing codebase, turning application requirements into working frontend features.",
+  },
+  
 ];
 
 const EDUCATION = {
